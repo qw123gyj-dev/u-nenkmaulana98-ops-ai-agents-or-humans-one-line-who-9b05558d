@@ -20,6 +20,13 @@ assert "\n" not in ENTRY
 assert 1 <= len(ENTRY) <= 280
 assert "http" not in ENTRY
 
+# The stance must stay explicit, with the concrete mechanism numbers:
+# "AI agents earn more" is the side taken, and "10,000" / "24/7" are the
+# numbers that carry the argument. Losing any of them guts the entry.
+assert "AI agents earn more" in ENTRY
+assert "10,000" in ENTRY
+assert "24/7" in ENTRY
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
